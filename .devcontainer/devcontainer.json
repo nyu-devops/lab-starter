@@ -13,6 +13,14 @@
 	"customizations":{
 		"vscode": {
 			"settings": {
+				"cSpell.words": [
+					"pytest",
+					"pipenv",
+					"autoremove",
+					"usermod",
+					"NOPASSWD",
+					"passwordless"
+				],
 				"[python]": {
 					"editor.defaultFormatter": "ms-python.black-formatter",
 					"editor.formatOnSave": true
