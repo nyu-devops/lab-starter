@@ -36,12 +36,11 @@ Follow the steps in `README.md` for installation on macOS or Windows.
 
 ## Dependency Highlights
 
-- `Werkzeug==3.0.1` – pinned to avoid breaking changes with Flask.
-- `Flask==3.0.1` – the web framework used in the lab.
-- `python-dotenv==0.21.1` – loads `.env` files.
-- `pytest`, `pytest-pspec`, `pytest-cov` – testing framework and coverage.
-- `coverage==7.3.2` – generates coverage reports.
-- `pylint==3.0.2`, `flake8==6.1.0`, `black==23.10.1` – code quality tools.
+- `Flask` – the web framework used in the lab.
+- `python-dotenv` – loads `.env` files.
+- `pytest`, `pytest-spec`, `pytest-cov` – testing framework and coverage.
+- `coverage` – generates coverage reports.
+- `pylint`, `flake8`, `black` – code quality tools.
 
 ## Docker / Remote Containers
 
