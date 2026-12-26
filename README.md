@@ -49,9 +49,24 @@ code --install-extension ms-vscode-remote.remote-containers
 
 That's it! You can now [bring up the development environment](#bring-up-the-development-environment).
 
+### Install on Windows using WinGet
+
+If you are using Windows, one option is to use `winget` to manage all of your development tools. **WinGet** is a command line tool enabling users to discover, install, upgrade, remove and configure applications on Windows 10, Windows 11, and Windows Server 2025 computers. This tool is the client interface to the Windows Package Manager service.
+
+Open a **PowerShell** and you can install all of the prerequisite software for the labs using these commands:
+
+```bash
+winget install -e --id Git.Git
+winget install -e --id Docker.DockerDesktop
+winget install -e --id Microsoft.VisualStudioCode
+code --install-extension ms-vscode-remote.remote-containers
+```
+
+That's it! You can now [bring up the development environment](#bring-up-the-development-environment).
+
 ### Install on Windows using Chocolatey
 
-If you are using a Windows it is strongly suggested that you use `choco` to manage all of your development tools. If you don't have Chocolatey you can find instructions to install it from [chocolatey.org](https://docs.chocolatey.org/en-us/choco/setup)
+If you are using a Windows another option is to use `choco` to manage all of your development tools. If you don't have **Chocolatey** you can find instructions to install it from [chocolatey.org](https://docs.chocolatey.org/en-us/choco/setup)
 
 Open a **Command Prompt** (`cmd`) and then:
 
